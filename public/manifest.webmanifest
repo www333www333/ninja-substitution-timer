@@ -1,0 +1,19 @@
+{
+  "name": "忍术 · 替身计时器",
+  "short_name": "替身计时",
+  "description": "为 iPhone 优化的替身术冷却计时器",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#080b0e",
+  "theme_color": "#090c10",
+  "orientation": "portrait",
+  "lang": "zh-CN",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
